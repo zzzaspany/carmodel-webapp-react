@@ -39,7 +39,7 @@ RUN npm run build
 # paths. The runtime user is Alpine's own `nginx`, which is **uid 100**, where the vendor image
 # used uid 101. Nothing outside the container depends on it: the Quadlet mounts no volumes and
 # publishes a port, so the uid is internal.
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 
 # nginx and nothing else. No modules: this serves static files and proxies one path, and each
 # module package would pin nginx to the exact version it was built against.
